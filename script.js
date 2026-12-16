@@ -16,9 +16,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
     if (yearEl) yearEl.textContent = new Date().getFullYear();
 
-    /* ---------------------------------------------------------
-       1. THEME: Light mode first. Dark blue mode only on click.
-    --------------------------------------------------------- */
+    /* 1. THEME: Light mode first, dark blue only on click */
     function initTheme() {
         const savedTheme = localStorage.getItem('theme');
         const currentTheme = savedTheme === 'dark' ? 'dark' : 'light';
@@ -53,15 +51,13 @@ document.addEventListener('DOMContentLoaded', function () {
     initTheme();
     if (themeToggleBtn) themeToggleBtn.addEventListener('click', toggleTheme);
 
-    /* ---------------------------------------------------------
-       2. DATA: All portfolio results + detailed content
-    --------------------------------------------------------- */
+    /* 2. PORTFOLIO DATA */
     const PORTFOLIO_DATA = [
         {
             id: 'zensar-associate',
             category: 'experience',
             title: 'Junior Associate – AI / Prompt Engineering & Data Operations',
-            company: 'Zensar Technologies Ltd. · Mumbai, India · Sep 2025 – Present · Client: Confidential',
+            company: 'Zensar Technologies Ltd. · Pune, India · Sep 2025 – Present',
             url: 'vrushabhjadkar.netlify.app › experience › zensar › junior-associate',
             snippet: 'Working on autonomous vehicle perception datasets, computer vision annotation, RAG/GenAI workflows, Python automation, and QC validation for ML teams.',
             tags: ['Python', 'OpenCV', 'YOLOv8', 'LangChain', 'RAG', 'FAISS', 'PySpark', 'Kafka', 'MLflow', 'Azure ML', 'QC & Validation'],
@@ -121,9 +117,7 @@ document.addEventListener('DOMContentLoaded', function () {
                             'Gained exposure to model optimization and ONNX-based inference deployment workflows.',
                             'Conducted quality checks on datasets completed by Labeling Associates (LAs), reviewed outputs before next processing stages, and validated against project-specific guidelines.',
                             'Maintained consistency across annotation batches and collaborated with cross-functional teams within Agile sprint cycles.'
-                        ],
-                        image: 'zs-project-4.jpg',
-                        imageAlt: 'Retrieval-Augmented Generation (RAG) Architecture Diagram'
+                        ]
                     }
                 ]
             }
@@ -169,6 +163,222 @@ document.addEventListener('DOMContentLoaded', function () {
                             'Developed a complete inventory management system for a retail shop and restaurant, reducing manual stock errors by 25%.',
                             'Created responsive web interfaces using HTML, CSS, and JavaScript, improving load time by 20%.',
                             'Collaborated with cross-functional teams to implement order handling, billing, and stock tracking features.'
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            id: 'kg-book-center',
+            category: 'work',
+            title: 'KG Book Center – Marathi-First Educational Bookstore',
+            company: 'E-commerce · Educational Bookstore · Web Development',
+            url: 'kgbookcenter.com',
+            snippet: 'A Marathi-first digital bookstore helping competitive examination aspirants (MPSC, UPSC, Police Bharti, Agniveer, Vanrakshak) discover, explore, and purchase study materials.',
+            tags: ['E-commerce', 'Web Development', 'Marathi-First', 'Admin Dashboard', 'Analytics', 'Responsive'],
+            thumb: { img: 'kg-book-center.jpg', fallbackClass: 'thumb-blue', icon: 'fas fa-book-open' },
+            detail: {
+                objective: 'KG Book Center is an online bookstore concept developed to make competitive examination resources more accessible to students through an intuitive, Marathi-first digital shopping experience.',
+                sections: [
+                    {
+                        heading: 'Problem Statement',
+                        bullets: [
+                            'Students preparing for competitive exams face difficulty finding relevant study materials across publishers and platforms.',
+                            'Traditional bookstores have limited digital accessibility, while generic e-commerce platforms lack a focused regional aspirant experience.'
+                        ]
+                    },
+                    {
+                        heading: 'Key Features',
+                        bullets: [
+                            'Interactive Book Catalogue: browse educational books with cover images, descriptions, and details.',
+                            'Smart Search & Filtering: discover books through search and category-based navigation.',
+                            'Multiple Purchasing Options: access different platforms to purchase selected books.',
+                            'Bestsellers & New Arrivals: dedicated sections highlighting popular and recently added books.',
+                            'Combo Offers: special collections and bundled book offers for exam preparation.',
+                            'Marathi-First Experience: interface designed for regional students and Marathi-speaking users.',
+                            'Admin Dashboard: manage book listings including adding, editing, and removing products.',
+                            'Analytics Integration: support website analytics and marketing tracking.',
+                            'Responsive Design: optimized across desktop, tablet, and mobile.'
+                        ]
+                    },
+                    {
+                        heading: 'My Contribution & Goal',
+                        bullets: [
+                            'Designed a user-friendly digital bookstore experience and structured book categories for easy navigation.',
+                            'Focused on responsive layouts, intuitive browsing, and the user journey from discovery to purchase.',
+                            'Incorporated administrative functionality for managing book information.',
+                            'Goal: simplify access to competitive examination books and connect students with relevant educational resources.'
+                        ],
+                        links: [
+                            { label: 'Visit KG Book Center', url: 'https://www.kgbookcenter.com', icon: 'fas fa-external-link-alt' }
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            id: 'mayecham-homespun',
+            category: 'work',
+            title: 'मायेचं | Mayecham – Homespun Products',
+            company: 'E-commerce · Brand Showcase · Web Development',
+            url: 'mayech-homespun-products-snowy.vercel.app',
+            snippet: 'A culturally inspired Marathi-branded storefront showcasing handmade and homespun products with warm visual design, product catalogue, categories, and direct customer enquiries.',
+            tags: ['E-commerce', 'Marathi Branding', 'Product Catalogue', 'Responsive', 'Brand Storytelling'],
+            thumb: { img: 'mayecham.jpg', fallbackClass: 'thumb-green', icon: 'fas fa-hands-holding-heart' },
+            detail: {
+                objective: 'मायेचं (Mayecham) is a brand-focused website designed to bring traditional handmade and homespun products into the digital marketplace, combining cultural storytelling with modern web design.',
+                sections: [
+                    {
+                        heading: 'Problem Statement',
+                        bullets: [
+                            'Many local artisans and small home-based businesses have limited opportunities to establish an online presence.',
+                            'Relying on traditional channels or third-party marketplaces restricts reach and brand identity.'
+                        ]
+                    },
+                    {
+                        heading: 'Key Features & Design Highlights',
+                        bullets: [
+                            'Product Catalogue: organized listings with images, descriptions, and pricing.',
+                            'Product Categories & Detail Pages: structured browsing and individual product information.',
+                            'Brand Storytelling: culturally inspired presentation reflecting warmth and authenticity.',
+                            'Responsive Interface: mobile-friendly layouts for convenient browsing.',
+                            'Product Management: content management for adding, editing, and maintaining listings.',
+                            'Customer Enquiries: contact and ordering flow connecting customers to the business.',
+                            'Marathi branding with Devanagari typography ("मायेचं") reflecting warmth and handmade authenticity.'
+                        ],
+                        links: [
+                            { label: 'Visit Mayecham Store', url: 'https://mayech-homespun-products-snowy.vercel.app/', icon: 'fas fa-external-link-alt' }
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            id: 'myfinance-tracker',
+            category: 'work',
+            title: 'MyFinance – Personal Finance Tracker',
+            company: 'Finance · Full-Stack Web Application · Data Visualization',
+            url: 'myfinance-pearl-pi.vercel.app',
+            snippet: 'A personal finance management app to track income, manage expenses, organize transactions, and understand financial habits through interactive dashboards and analytics.',
+            tags: ['Full-Stack', 'Dashboard', 'Data Visualization', 'Authentication', 'Budgeting', 'CRUD'],
+            thumb: { img: 'myfinance.jpg', fallbackClass: 'thumb-indigo', icon: 'fas fa-chart-pie' },
+            detail: {
+                objective: 'MyFinance is a personal finance tracking application designed to simplify everyday financial management through centralized transaction tracking, budgeting, and visual analytics.',
+                sections: [
+                    {
+                        heading: 'Problem Statement',
+                        bullets: [
+                            'Managing finances manually via notebooks or spreadsheets becomes difficult as transactions grow.',
+                            'Users struggle to identify spending patterns, monitor monthly expenses, and maintain budgets.'
+                        ]
+                    },
+                    {
+                        heading: 'Key Features',
+                        bullets: [
+                            'User Authentication: registration and login with secure password handling.',
+                            'Transaction Management: add, update, and delete income and expense records.',
+                            'Expense Categorization: food, transportation, bills, salary, etc.',
+                            'Financial Dashboard: income, expenses, and available balance summaries.',
+                            'Interactive Analytics: category-wise charts and income-vs-expense comparisons.',
+                            'Transaction Filtering: search/filter by dates, categories, and types.',
+                            'Budget Management: monthly spending limits and category-wise utilization.',
+                            'Transaction History: organized record of previous financial activities.'
+                        ]
+                    },
+                    {
+                        heading: 'Technical Highlights',
+                        bullets: [
+                            'Structured data models for users, transactions, and categories.',
+                            'CRUD operations and backend API functionality for financial data.',
+                            'Database queries and aggregation logic for financial summaries.',
+                            'Integrated data visualization for actionable insights.',
+                            'Input validation and authentication mechanisms.'
+                        ],
+                        links: [
+                            { label: 'Open MyFinance Dashboard', url: 'https://myfinance-pearl-pi.vercel.app/dashboard.html', icon: 'fas fa-external-link-alt' }
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            id: 'gk-shoes-store',
+            category: 'work',
+            title: 'GK Shoes – Online Footwear Store',
+            company: 'E-commerce · Retail · Full-Stack Web Development',
+            url: 'gk-shoes-78xg.vercel.app',
+            snippet: 'An online footwear shopping platform with product catalogue, category browsing (men/women/kids), smart size/brand/price filters, cart, checkout, accounts, and admin dashboard.',
+            tags: ['E-commerce', 'Shopping Cart', 'Checkout', 'Admin Dashboard', 'Responsive', 'Full-Stack'],
+            thumb: { img: 'gk-shoes.jpg', fallbackClass: 'thumb-slate', icon: 'fas fa-shoe-prints' },
+            detail: {
+                objective: 'GK Shoes is an e-commerce website concept for footwear retail businesses, providing a structured shopping experience with product browsing, filtering, and streamlined purchasing.',
+                sections: [
+                    {
+                        heading: 'Problem Statement',
+                        bullets: [
+                            'Traditional footwear retailers depend on physical stores, limiting inventory visibility and customer reach beyond local areas.',
+                            'GK Shoes brings the footwear shopping experience online through a dedicated digital retail platform.'
+                        ]
+                    },
+                    {
+                        heading: 'Key Features',
+                        bullets: [
+                            'Product Catalogue: footwear collections with images, descriptions, and pricing.',
+                            'Category-Based Browsing: men\'s, women\'s, and children\'s footwear.',
+                            'Smart Search & Filters: filter by size, brand, category, and price range.',
+                            'Product Detail Pages: sizes, colours, stock details, and specifications.',
+                            'Shopping Cart: add/remove products and update quantities.',
+                            'Checkout Flow: order summary and customer address collection.',
+                            'User Accounts: registration and login.',
+                            'Order Management & Admin Dashboard: manage products, inventory, and incoming orders.'
+                        ]
+                    },
+                    {
+                        heading: 'Technical Highlights',
+                        bullets: [
+                            'Structured product listings and category-based navigation.',
+                            'Product filtering and search functionality.',
+                            'Shopping cart with quantity management.',
+                            'Structured checkout and order management workflow.',
+                            'Responsive product layouts and secure input handling.'
+                        ],
+                        links: [
+                            { label: 'Visit GK Shoes Store', url: 'https://gk-shoes-78xg.vercel.app/index.html', icon: 'fas fa-external-link-alt' }
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            id: 'organic-farming-impact',
+            category: 'work',
+            title: 'Organic Farming Impact',
+            company: 'Sustainable Development · Environmental Awareness · First-Year Internship',
+            url: 'vehement2003.github.io/Impactorganicfarminggithub.io',
+            snippet: 'Educational website from a first-year internship promoting sustainable agriculture and organic farming through research, farmer outreach, and multi-page resources.',
+            tags: ['Research', 'Sustainable Agriculture', 'GitHub Pages', 'HTML5', 'CSS3', 'JavaScript'],
+            thumb: { img: 'organic-farming.jpg', fallbackClass: 'thumb-green', icon: 'fas fa-seedling' },
+            detail: {
+                objective: 'Organic Farming Impact is an educational and awareness-focused website developed during a first-year internship promoting sustainable agriculture and organic farming practices.',
+                sections: [
+                    {
+                        heading: 'Overview',
+                        bullets: [
+                            'Worked as part of a five-member team researching environmentally responsible agricultural methods and farmer challenges.',
+                            'Explored organic fertilizers, composting, crop rotation, green manure, vermiculture, and natural pest management.',
+                            'Participated in farmer awareness activities and documented interactions with farmers, agricultural officers, industry representatives, and researchers.',
+                            'Collaborated with IMC on organic fertilizer solutions and studied institutional support with the Department of Agriculture and Horticulture and ICAR.'
+                        ]
+                    },
+                    {
+                        heading: 'Website Features & Technology',
+                        bullets: [
+                            'Informational homepage, internship overview, educational resources, and benefits sections (environmental, economic, health).',
+                            'Educational blog, image gallery, multi-page navigation, and contact section.',
+                            'Built with HTML5, CSS3, JavaScript, Git/GitHub, and hosted on GitHub Pages.'
+                        ],
+                        links: [
+                            { label: 'Visit Organic Farming Impact', url: 'https://vehement2003.github.io/Impactorganicfarminggithub.io/', icon: 'fas fa-external-link-alt' }
                         ]
                     }
                 ]
@@ -306,31 +516,6 @@ document.addEventListener('DOMContentLoaded', function () {
             }
         },
         {
-            id: 'organic-farming',
-            category: 'work',
-            title: 'Impact of Organic Farming',
-            company: 'Outreach & Web Project',
-            url: 'vrushabhjadkar.netlify.app › work › organic-farming',
-            snippet: 'Internship project promoting organic farming; includes outreach and informational website.',
-            tags: ['Web Development', 'Outreach'],
-            thumb: { img: '', fallbackClass: 'thumb-green', icon: 'fas fa-seedling' },
-            detail: {
-                objective: 'Promote organic farming awareness through a dedicated informational website and outreach.',
-                sections: [
-                    {
-                        heading: 'Key Contributions',
-                        bullets: [
-                            'Designed and published an informational website highlighting the impact and benefits of organic farming.',
-                            'Conducted outreach to share findings and resources.'
-                        ],
-                        links: [
-                            { label: 'Visit Website', url: 'https://vehement2003.github.io/Impactorganicfarminggithub.io/', icon: 'fas fa-external-link-alt' }
-                        ]
-                    }
-                ]
-            }
-        },
-        {
             id: 'stammer-research',
             category: 'research',
             title: 'Stammering Detection Using CNN-LSTM Architecture',
@@ -422,26 +607,11 @@ document.addEventListener('DOMContentLoaded', function () {
             detail: {
                 objective: 'Comprehensive technical toolkit across AI, computer vision, data engineering, and cloud/DevOps.',
                 sections: [
-                    {
-                        heading: 'Programming',
-                        bullets: ['Python, JavaScript, HTML5, CSS3, SQL, Linux, Shell Scripting, Pandas, NumPy']
-                    },
-                    {
-                        heading: 'Computer Vision & Data Operations',
-                        bullets: ['OpenCV, YOLOv8, Object Detection, Boundary Annotation, Data Validation, QC']
-                    },
-                    {
-                        heading: 'AI / ML / GenAI',
-                        bullets: ['TensorFlow, Keras, ConvLSTM, CNN, Machine Learning, Deep Learning, GPT integrations, LangChain, RAG, Embeddings, FAISS, Vector Databases']
-                    },
-                    {
-                        heading: 'Data Engineering & ML Ops',
-                        bullets: ['Apache Kafka, PySpark, Delta Lake, Apache Airflow, MLflow, Azure ML, ONNX inference']
-                    },
-                    {
-                        heading: 'DevOps, Cloud & Visualization',
-                        bullets: ['Docker, AWS, CI/CD, Git/GitHub, Flask, Django, Streamlit, Power BI, Tableau, Selenium, BeautifulSoup']
-                    }
+                    { heading: 'Programming', bullets: ['Python, JavaScript, HTML5, CSS3, SQL, Linux, Shell Scripting, Pandas, NumPy'] },
+                    { heading: 'Computer Vision & Data Operations', bullets: ['OpenCV, YOLOv8, Object Detection, Boundary Annotation, Data Validation, QC'] },
+                    { heading: 'AI / ML / GenAI', bullets: ['TensorFlow, Keras, ConvLSTM, CNN, Machine Learning, Deep Learning, GPT integrations, LangChain, RAG, Embeddings, FAISS, Vector Databases'] },
+                    { heading: 'Data Engineering & ML Ops', bullets: ['Apache Kafka, PySpark, Delta Lake, Apache Airflow, MLflow, Azure ML, ONNX inference'] },
+                    { heading: 'DevOps, Cloud & Visualization', bullets: ['Docker, AWS, CI/CD, Git/GitHub, Flask, Django, Streamlit, Power BI, Tableau, Selenium, BeautifulSoup'] }
                 ]
             }
         },
@@ -451,7 +621,7 @@ document.addEventListener('DOMContentLoaded', function () {
             title: 'Contact Vrushabh Jadkar',
             company: 'Get In Touch',
             url: 'vrushabhjadkar.netlify.app › contact',
-            snippet: 'Email: jadkarvrushabh@gmail.com · Phone: +91 7370032003 · LinkedIn · GitHub · Mumbai / Pune, India.',
+            snippet: 'Email: jadkarvrushabh@gmail.com · Phone: +91 7370032003 · LinkedIn · GitHub · Pune, India.',
             tags: ['Email', 'Phone', 'LinkedIn', 'GitHub'],
             thumb: { img: '', fallbackClass: 'thumb-blue', icon: 'fas fa-envelope-open-text' },
             detail: {
@@ -462,7 +632,7 @@ document.addEventListener('DOMContentLoaded', function () {
                         bullets: [
                             'Email: jadkarvrushabh@gmail.com',
                             'Phone: +91 7370032003',
-                            'Location: Mumbai / Pune, Maharashtra, India'
+                            'Location: Pune, Maharashtra, India'
                         ],
                         links: [
                             { label: 'Send Email', url: 'mailto:jadkarvrushabh@gmail.com?subject=Contact%20from%20Portfolio&body=Hi%20Vrushabh%2C%0A%0AI%20would%20like%20to%20get%20in%20touch%20with%20you%20regarding...', icon: 'fas fa-envelope' },
@@ -475,9 +645,7 @@ document.addEventListener('DOMContentLoaded', function () {
         }
     ];
 
-    /* ---------------------------------------------------------
-       3. STATE & RENDERING
-    --------------------------------------------------------- */
+    /* 3. STATE & RENDERING */
     let activeCategory = 'all';
     let currentDetailId = null;
 
@@ -496,7 +664,6 @@ document.addEventListener('DOMContentLoaded', function () {
             return matchesCategory && matchesQuery;
         });
 
-        // Summary card & profile sidebar only when category is 'all'
         const isAllTab = activeCategory === 'all';
         if (profileSidebar) profileSidebar.style.display = isAllTab ? 'block' : 'none';
         if (summaryCard) summaryCard.style.display = isAllTab ? 'block' : 'none';
@@ -545,12 +712,10 @@ document.addEventListener('DOMContentLoaded', function () {
             `;
         }).join('');
 
-        // Attach click handlers for opening detail views
         resultsList.querySelectorAll('[data-open-detail]').forEach(link => {
             link.addEventListener('click', function (e) {
                 e.preventDefault();
-                const id = this.getAttribute('data-open-detail');
-                openDetail(id);
+                openDetail(this.getAttribute('data-open-detail'));
             });
         });
     }
@@ -572,10 +737,7 @@ document.addEventListener('DOMContentLoaded', function () {
                 <ul class="detail-list">
                     ${sec.bullets.map(b => `<li>${b}</li>`).join('')}
                 </ul>
-                ${sec.image ? `
-                    <img src="${sec.image}" alt="${sec.imageAlt || sec.heading}" class="detail-subcard-img"
-                         onerror="this.style.display='none';">
-                ` : ''}
+                ${sec.image ? `<img src="${sec.image}" alt="${sec.imageAlt || sec.heading}" class="detail-subcard-img" onerror="this.style.display='none';">` : ''}
                 ${sec.links ? `
                     <div class="detail-links-row">
                         ${sec.links.map(l => `<a href="${l.url}" target="_blank" rel="noopener noreferrer" class="detail-link"><i class="${l.icon}"></i> ${l.label}</a>`).join('')}
@@ -599,9 +761,7 @@ document.addEventListener('DOMContentLoaded', function () {
         `;
 
         const backBtn = document.getElementById('detail-back-btn');
-        if (backBtn) {
-            backBtn.addEventListener('click', closeDetail);
-        }
+        if (backBtn) backBtn.addEventListener('click', closeDetail);
         window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
@@ -612,9 +772,7 @@ document.addEventListener('DOMContentLoaded', function () {
         window.location.hash = '#/';
     }
 
-    /* ---------------------------------------------------------
-       4. TAB / SEARCH / HASH EVENTS
-    --------------------------------------------------------- */
+    /* 4. EVENTS */
     tabButtons.forEach(btn => {
         btn.addEventListener('click', function () {
             tabButtons.forEach(b => b.classList.remove('active'));
@@ -674,9 +832,6 @@ document.addEventListener('DOMContentLoaded', function () {
 
     window.addEventListener('hashchange', handleHashChange);
 
-    /* ---------------------------------------------------------
-       5. SHARE BUTTON
-    --------------------------------------------------------- */
     if (shareBtn) {
         shareBtn.addEventListener('click', async function () {
             const shareData = {
@@ -698,9 +853,6 @@ document.addEventListener('DOMContentLoaded', function () {
         });
     }
 
-    /* ---------------------------------------------------------
-       6. INITIALIZE
-    --------------------------------------------------------- */
     renderResults();
     handleHashChange();
 });
